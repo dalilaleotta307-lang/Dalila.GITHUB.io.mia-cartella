@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <link rel="stylesheet" href="CSS ES 2.css"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Botanic Wars - Il nuovo libro di Stefano Mancuso">
+    <title>BOTANIC WARS</title>
+    <link rel="stylesheet" href="StyleBT.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Kameron:wght@400..700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <!-- HERO SECTION - Full width verde senza margini -->
+    <section id="hero">
+        <div class="hero-full-green">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Cerca nel sito...">
+                
+            </div>
+
+            <h1 class="hero-title">BOTANIC WARS</h1>
+
+            <p class="hero-quote">
+                Come ha scritto Piero Angela, il nostro pianeta è in una situazione critica.<br>
+                Ma se vogliamo salvarlo, dobbiamo capire che le piante sono i nostri alleati più potenti.<br>
+                Stefano Mancuso ci spiega come.
+            </p>
+
+            <a href="#mancuso" class="btn-leggi">Leggi di più</a>
+        </div>
+    </section>
+
+    <!-- SEZIONE 2 - CHI È STEFANO MANCUSO? -->
+    <section id="mancuso" class="section-mancuso">
+        <div class="container">
+            <div class="mancuso-grid">
+                <div class="mancuso-left">
+                    <h2>CHI È STEFANO MANCUSO?</h2>
+                </div>
+                <div class="mancuso-right">
+                    <blockquote>
+                        “Le piante sono esseri intelligenti, comunicano, hanno memoria e prendono decisioni. Non sono solo organismi passivi, ma veri e propri soggetti attivi del pianeta.”
+                    </blockquote>
+                    <p>
+                        Stefano Mancuso, botanico di fama internazionale, è uno dei massimi esperti mondiali di neurobiologia vegetale. 
+                        Le sue ricerche hanno rivoluzionato il modo in cui guardiamo alle piante, dimostrando che possiedono intelligenza, 
+                        memoria e capacità di comunicazione. Autore di bestseller tradotti in tutto il mondo, Mancuso è anche un instancabile divulgatore.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- SEZIONE 3 - GRID 3 colonne -->
+    <section id="approfondimenti" class="section-grid">
+        <div class="container">
+            <div class="grid-3">
+                <article class="card">
+                    <img src="viola.webp" alt="Specie Aliene a Prato">
+                    <div class="card-content">
+                        <h3>Specie Aliene a Prato</h3>
+                        <p>Le piante invasive stanno cambiando il paesaggio toscano. Un'indagine sul campo rivela come le specie aliene stiano conquistando gli ecosistemi locali.</p>
+                        
+                    </div>
+                </article>
+
+                <article class="card featured">
+                    <img src="bosc.png" alt="Mille miliardi di alberi">
+                    <div class="card-content">
+                        <h3>Mille miliardi di alberi</h3>
+                        <p class="book-subtitle">Il nuovo libro di Stefano Mancuso</p>
+                        <p>Un viaggio alla scoperta del mondo vegetale e del suo ruolo fondamentale per la sopravvivenza del pianeta.</p>
+                       
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="commu.png" alt="La divulgazione">
+                    <div class="card-content">
+                        <h3>La divulgazione</h3>
+                        <p>Come Stefano Mancuso ha portato la scienza delle piante fuori dai laboratori per arrivare a milioni di persone in tutto il mondo.</p>
+                        
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEZIONE NEWS CARDS - Trasformate come da immagine di riferimento -->
+    <section class="section-news">
+        <div class="container">
+            <!-- Card 1: Specie Aliene a Prato -->
+            <div class="news-card card-green">
+                <h2>Specie Aliene a Prato</h2>
+                <p>La più recente presa di posizione della comunità scientifica rispetto a un’iniziativa di Mancuso rivolta a un gruppo di quest’anno quando tre società scientifiche (Società Botanica Italiana, Società Italiana di Biogeografia e Società Italiana di Scienze della Vegetazione) hanno fortemente criticato il progetto di un parco urbano realizzato a Prato: “Il Bosco delle Neofite”.</p>
+                <a href="#" class="news-badge">NEWS</a>
+            </div>
+
+            <!-- Card 2: La divulgazione -->
+            <div class="news-card card-dark">
+                <h2>La divulgazione</h2>
+                <p>Parlo oggi, in una società nella quale il rumore di fondo ha raggiunto un livello assordante e la soglia dell’attenzione è sempre più bassa, è una sfida che in pochi riescono a vincere. C’è chi però ce la fa eccezionalmente, anche in campi fino a poco tempo fa considerati di scarso interesse come la botanica, la zoologia, la micologia e le scienze del suolo.</p>
+                <a href="#" class="news-badge">NEWS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2026 Progetto Botanic Wars - Esercitazione Web Design</p>
+            <p>Informazioni sul progetto e crediti</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSearch() {
+            const query = document.getElementById('search-input').value.trim();
+            if (query) {
+                alert('🔍 Ricerca per: "' + query + '"');
+            } else {
+                alert('Inserisci un termine di ricerca');
+            }
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
